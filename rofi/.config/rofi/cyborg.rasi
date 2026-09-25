@@ -1,0 +1,27 @@
+* {
+    bg:             #26221e;
+    bg-dim:         #151310;
+    bg1:            #332d27;
+    bg2:            #3f382f;
+    black:          #26221e;
+    red:            #e57b7b;
+    green:          #72bc73;
+    yellow:         #DEC46A;
+    blue:           #7ac7ff;
+    magenta:        #c77be8;
+    cyan:           #72E0E2;
+    white:          #ede8e2;
+    black-bright:   #5c5855;
+    red-bright:     #ff9a93;
+    green-bright:   #b1db8a;
+    yellow-bright:  #E8F598;
+    blue-bright:    #89caea;
+    magenta-bright: #e8b0ff;
+    cyan-bright:    #a1e8eb;
+    white-bright:   #fcf9f5;
+
+    grey:          #b0aba5;
+    grey-dim:      #9a9590;
+  }
+
+@import "./theme-base.rasi"

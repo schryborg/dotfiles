@@ -1,0 +1,26 @@
+* {
+    bg:             #1a1917;
+    bg-dark:        #110f0e;
+    bg-highlight:   #2d2a27;
+    bg-visual:      #383430;
+    black:          #1a1917;
+    red:            #D96060;
+    green:          #5DA85E;
+    yellow:         #DEC46A;
+    blue:           #51afef;
+    magenta:        #B165DB;
+    cyan:           #72E0E2;
+    white:          #ede8e2;
+    black-bright:   #5c5855;
+    red-bright:     #E87A72;
+    green-bright:   #b1db8a;
+    yellow-bright:  #E8F598;
+    blue-bright:    #89caea;
+    magenta-bright: #d391ff;
+    cyan-bright:    #a1e8eb;
+    white-bright:   #fcf9f5;
+
+    grey0:          #8a8681;
+    grey1:          #6e6a65;
+    grey2:          #504b47;
+  }

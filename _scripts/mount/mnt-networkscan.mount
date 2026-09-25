@@ -1,0 +1,13 @@
+[Unit]
+Description=Unraid SMB Share
+After=network-online.target
+Wants=network-online.target
+
+[Mount]
+What=//192.168.1.101/networkscan
+Where=/mnt/networkscan
+Type=cifs
+Options=credentials=/etc/samba/smbcredentials-unraid,iocharset=utf8,rw,_netdev,file_mode=0777,dir_mode=0777
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,111 @@
+# save as theme.toml
+[app]
+overall = { bg = "#26221e" }
+
+[mgr]
+cwd = { fg = "#72E0E2" }
+find_keyword  = { fg = "#DEC46A", bold = true, italic = true, underline = true }
+find_position = { fg = "#c77be8", bg = "reset", bold = true, italic = true }
+border_style = { fg = "#3f382f" }
+
+# Marker
+marker_copied   = { fg = "#72bc73",  bg = "#72bc73" }
+marker_cut      = { fg = "#e57b7b",    bg = "#e57b7b" }
+marker_marked   = { fg = "#72E0E2",   bg = "#72E0E2" }
+marker_selected = { fg = "#DEC46A", bg = "#DEC46A" }
+marker_symbol   = "│"
+
+# Count
+count_copied   = { fg = "#ede8e2", bg = "#72bc73" }
+count_cut      = { fg = "#ede8e2", bg = "#e57b7b" }
+count_selected = { fg = "#26221e", bg = "#DEC46A" }
+
+# [indicator]
+# parent = { fg = "#72bc73", bg = "#26221e" }
+# current = { fg = "#72bc73", bg = "#26221e" }
+# preview = { fg = "#72bc73", bg = "#26221e" }
+
+[tabs]
+active   = { fg = "#ede8e2", bg = "#3f382f", bold = true }
+inactive = { fg = "#b0aba5", bg = "#26221e", italic = true }
+sep_inner = { open = "", close = "" }
+sep_outer = { open = "", close = "" }
+
+[mode]
+normal_main = { fg = "#26221e", bg = "#7ac7ff", bold = true }
+normal_alt  = { fg = "#7ac7ff", bg = "#332d27" }
+
+# Select mode
+select_main = { fg = "#26221e", bg = "#7ac7ff", bold = true }
+select_alt  = { fg = "#7ac7ff", bg = "#332d27" }
+
+# Unset mode
+unset_main = { fg = "#26221e", bg = "#e57b7b", bold = true }
+unset_alt  =  { fg = "#e57b7b", bg = "#332d27" }
+
+[status]
+perm_type = { fg = "#72bc73"}
+perm_read = { fg = "#DEC46A" }
+perm_write = { fg = "#e57b7b" }
+perm_exec = { fg = "#72E0E2" }
+perm_sep = { fg = "#ede8e2" }
+
+progress_label  = { fg = "#ede8e2", bold = false }
+progress_normal = { fg = "#72bc73", bg = "#332d27" }
+progress_error  = { fg = "#DEC46A", bg = "#e57b7b" }
+
+[confirm]
+border     = { fg = "#72E0E2" }
+title      = { fg = "#72E0E2" }
+btn_yes    = {}
+btn_no     = {}
+btn_labels = [ "  [Y]es  ", "  (N)o  " ]
+
+progress_normal = { fg = "#72bc73", bg = "#332d27" }
+progress_error  = { fg = "#26221e", bg = "#e57b7b" }
+
+[icon]
+globs = []
+prepend_dirs  = [
+  { name = ".config", text = "", fg = "#7ac7ff" },
+  { name = ".git", text = "", fg = "#7ac7ff" },
+        { name = ".github", text = "", fg = "#7ac7ff" },
+        { name = ".npm", text = "", fg = "#7ac7ff" },
+        { name = "Desktop", text = "", fg = "#7ac7ff" },
+        { name = "Development", text = "", fg = "#7ac7ff" },
+        { name = "Documents", text = "", fg = "#7ac7ff" },
+        { name = "Downloads", text = "", fg = "#7ac7ff" },
+        { name = "Library", text = "", fg = "#7ac7ff" },
+        { name = "Movies", text = "", fg = "#7ac7ff" },
+        { name = "Music", text = "", fg = "#7ac7ff" },
+        { name = "Pictures", text = "", fg = "#7ac7ff" },
+        { name = "Public", text = "", fg = "#7ac7ff" },
+        { name = "Videos", text = "", fg = "#7ac7ff" },
+]
+prepend_conds = [
+  { if = "dir", text = "" , fg = "#7ac7ff" }
+]
+
+
+[filetype]
+
+# rules = [
+#       # Image
+#       { mime = "image/*", fg = "#dbbc7f" },
+#       # Media
+#       { mime = "{audio,video}/*", fg = "#d699b6" },
+#       # Archive
+#       { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#e57b7b" },
+#       # Document
+#       { mime = "application/{pdf,doc,rtf}", fg = "#72E0E2" },
+#       # Virtual file system
+#       # { mime = "vfs/{absent,stale}", fg = "gray" },
+#       # Special file
+#       { url = "*", is = "orphan", bg = "#e57b7b" },
+#       { url = "*", is = "exec"  , fg = "#83c092" },
+#       # Dummy file
+#       { url = "*", is = "dummy", bg = "#e57b7b" },
+#       { url = "*/", is = "dummy", bg = "#e57b7b" },
+#       # Fallback
+#       { url = "*/", fg = "" }
+# ]

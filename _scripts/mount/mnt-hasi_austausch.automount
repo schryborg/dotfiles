@@ -1,0 +1,8 @@
+[Unit]
+Description=Automount Unraid SMB Share
+
+[Automount]
+Where=/mnt/hasi_austausch/
+
+[Install]
+WantedBy=multi-user.target

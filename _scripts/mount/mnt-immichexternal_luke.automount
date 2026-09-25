@@ -1,0 +1,8 @@
+[Unit]
+Description=Automount Unraid SMB Share
+
+[Automount]
+Where=/mnt/immichexternal_luke
+
+[Install]
+WantedBy=multi-user.target

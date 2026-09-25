@@ -1,0 +1,121 @@
+@define-color bg #26221e;
+@define-color bg_dim #151310;
+@define-color bg1 #332d27;
+@define-color bg2 #3f382f;
+
+@define-color fg #ede8e2;
+
+@define-color grey #b0aba5;
+@define-color grey_dim #9a9590;
+
+@define-color black #26221e;
+@define-color red #e57b7b;
+@define-color green #72bc73;
+@define-color yellow #DEC46A;
+@define-color blue #7ac7ff;
+@define-color magenta #c77be8;
+@define-color cyan #72E0E2;
+@define-color white #ede8e2;
+
+@define-color black_bright #5c5855;
+@define-color red_bright #ff9a93;
+@define-color green_bright #b1db8a;
+@define-color yellow_bright #E8F598;
+@define-color blue_bright #89caea;
+@define-color magenta_bright #e8b0ff;
+@define-color cyan_bright #a1e8eb;
+@define-color white_bright #fcf9f5;
+
+
+* {
+  font-family: "JetBrains Mono NerdFont";
+  font-size: 14px;
+  /* font-weight: regular; */
+}
+
+* {
+  color: @fg;
+  background: none;
+  padding: 0px 10px;
+  margin: 5px 1px;
+  border-radius: 100px;
+}
+
+#bar {
+  background: none;
+}
+
+#bar.sel {
+  background: none;
+  margin: 5px 10px;
+}
+
+#tags {
+  padding: 0px 5px;
+  background-color: transparent;
+  color: @fg;
+}
+
+#tags.active {
+  background-color: transparent;
+  color: @cyan;
+}
+
+#tags.urgent {
+  background-color: transparent;
+  color: @red;
+}
+
+#tags:hover {
+  background-color: @bg2;
+}
+
+#title {
+  background-color: transparent;
+  color: @fg;
+}
+
+#layout {
+  min-width: 37px;
+  background-color: transparent;
+  color: @yellow;
+}
+
+#tray {
+  background-color: transparent;
+}
+
+#brightness {
+  background: none;
+  color: @yellow;
+}
+
+#volume {
+  background: none;
+  color: @magenta;
+}
+
+#battery {
+  background: none;
+  color: @green;
+}
+
+#clock {
+  background: none;
+  color: @fg;
+}
+
+#cpu {
+  background: none;
+  color: @fg;
+}
+
+#mem {
+  background: none;
+  color: @fg;
+}
+
+#custom-launcher {
+  background: none;
+  color: @blue;
+}

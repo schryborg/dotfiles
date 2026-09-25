@@ -1,0 +1,8 @@
+[Unit]
+Description=Automount Unraid SMB Share
+
+[Automount]
+Where=/mnt/footage/
+
+[Install]
+WantedBy=multi-user.target
