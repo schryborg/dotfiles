@@ -131,6 +131,8 @@ export VISUAL="nvim"
 alias tfi="infisical run --env=prod --path=/ -- tofu init"
 alias tfp="infisical run --env=prod --path=/ -- tofu plan"
 alias tfa="infisical run --env=prod --path=/ -- tofu apply"
+alias tft="infisical run --env=prod --path=/ -- tofu taint"
+alias tfs="infisical run --env=prod --path=/ -- tofu state"
 
 eval "$(starship init zsh)"
 eval "$(keychain add --eval ~/.ssh/id_ed25519)"
