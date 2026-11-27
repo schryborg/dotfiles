@@ -1,0 +1,33 @@
+{
+  "mango/workspaces": {
+    "format": "{icon}",
+    "format-icons": {
+      // "1": "一",
+      // "2": "二",
+      "active": "",
+      "default": "",
+      "urgent": "",
+      "empty": ""
+    },
+    "hide-empty": false,
+    "on-click": "activate",
+    // "on-click-right": "toggle",
+    "overview-label": ""
+  },
+  "mango/keymode": {
+    "format": "[{mode}]",
+    "format-resize": " Resizing"
+  },
+  "mango/window": {
+    "format": "{}",
+    "icon-size": 20
+  },
+  "mango/layout": {
+    "format": "[] {symbol}",
+    "format-S": "󰌌 {symbol}",
+    "format-M": "󰕰 {symbol}"
+  },
+  "mango/language": {
+    "format": "{short}"
+  }
+}

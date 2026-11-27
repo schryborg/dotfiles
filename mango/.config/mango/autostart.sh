@@ -6,7 +6,8 @@
 #   waybar -c ~/.config/waybar/mango-desktop.jsonc >/dev/null 2>&1 &
 # fi
 
-mangobar -c ~/.config/mangobar/config.jsonc >/dev/null 2>&1 &
+# mangobar -c ~/.config/mangobar/config.jsonc >/dev/null 2>&1 &
+waybar -c ~/.config/waybar/mango-config.jsonc >/dev/null 2>&1 &
 mako >/dev/null 2>&1 &
 nextcloud >/dev/null 2>&1 &
 nm-applet >/dev/null 2>&1 &
